@@ -1,6 +1,6 @@
 # OwnCloud-Office
 
-OwnCloud: http://localhost:9900"
+OwnCloud: http://localhost:8080"
 
 Collabora: http://localhost:9980"
 
