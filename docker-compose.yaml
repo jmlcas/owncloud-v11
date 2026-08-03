@@ -56,7 +56,7 @@ services:
     image: onlyoffice/documentserver:latest
     container_name: onlyoffice
     stdin_open: true
-    tty: true    
+    tty: true
     restart: unless-stopped
     ports:
       - "9920:80"
